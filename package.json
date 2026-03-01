@@ -16,7 +16,8 @@
   "scripts": {
     "build": "tsc -p .",
     "start": "node ./dist/server.js",
-    "dev": "nodemon --exec tsx src/server.ts"
+    "dev": "nodemon --exec tsx src/server.ts",
+    "prepare": "husky"
   },
   "dependencies": {
     "express": "^5.2.1"
@@ -31,5 +32,8 @@
     "ts-node": "^10.9.2",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
+  },
+  "lint-staged": {
+    "**/*": "prettier --write --ignore-unknown"
   }
 }
