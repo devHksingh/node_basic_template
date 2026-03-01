@@ -1,0 +1,35 @@
+{
+  "name": "backend_template",
+  "version": "1.0.0",
+  "description": "node based backend template with typescript",
+  "keywords": [
+    "template"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "yes"
+  },
+  "license": "ISC",
+  "author": "harshit",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node ./dist/server.js",
+    "dev": "nodemon --exec tsx src/server.ts"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.3",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.3.1",
+    "nodemon": "^3.1.14",
+    "prettier": "3.8.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

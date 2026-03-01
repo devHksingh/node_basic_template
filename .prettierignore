@@ -1,0 +1,12 @@
+# Ignore artifacts:
+build
+coverage
+logs
+dist
+node_modules
+.env
+# Ignore config files:
+tsconfig.json
+eslint.config.js
+prettier.config.js
+jest.config.js
